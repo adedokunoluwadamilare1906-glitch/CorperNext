@@ -4,48 +4,73 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CorperNext: Your NYSC Year and What Comes After</title>
+<meta name="description" content="Free guides for Nigerian corps members: camp, relocation, PPA, clearance, opportunities and careers.">
+<meta name="theme-color" content="#0f7a4a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CorperNext: Your NYSC Year and What Comes After">
+<meta property="og:description" content="Free step-by-step guides for camp, PPA, clearance, scholarships and careers.">
+<meta property="og:image" content="https://adedokunoluwadamilare1906-glitch.github.io/CorperNext/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230f7a4a'/%3E%3Cpath d='M4 11l8-4 8 4-8 4zM8 13v3c2 1.5 6 1.5 8 0v-3' fill='none' stroke='white' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#f6f8f6;--card:#fff;--ink:#12201a;--mute:#5b6b63;--line:#dfe7e2;--brand:#0f7a4a;--brand2:#e9f6ef}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1512;--card:#16201b;--ink:#eaf2ed;--mute:#93a69b;--line:#26352d;--brand:#3ccf8a;--brand2:#14291f}}
+:root{--bg:#f6f8f6;--card:#fff;--ink:#12201a;--mute:#5b6b63;--line:#dfe7e2;--brand:#0f7a4a;--brand2:#e9f6ef;--gold:#c9931a}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1512;--card:#16201b;--ink:#eaf2ed;--mute:#93a69b;--line:#26352d;--brand:#3ccf8a;--brand2:#14291f;--gold:#e3b341}}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:56px}
-.logo{font-weight:800;font-size:1.15rem}.logo b{color:var(--brand)}
-.links{display:flex;gap:16px;font-size:.9rem;color:var(--mute)}
-.hero{padding:40px 0 20px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:58px;gap:10px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.15rem}.logo b{color:var(--brand)}
+.logo svg{width:30px;height:30px}
+.links{display:flex;gap:14px;font-size:.9rem;color:var(--mute);align-items:center}
+.btn{display:inline-block;border:0;background:var(--brand);color:#fff;font:inherit;font-weight:600;font-size:.9rem;padding:9px 16px;border-radius:10px;cursor:pointer}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.hero{display:grid;gap:24px;padding:36px 0 18px;align-items:center}
+@media(min-width:760px){.hero{grid-template-columns:1.1fr .9fr}}
 .tag{display:inline-block;background:var(--brand2);color:var(--brand);font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:99px}
 h1{font-size:clamp(1.9rem,7vw,3rem);line-height:1.12;letter-spacing:-.03em;margin:14px 0 10px}
 h1 span{color:var(--brand)}
-.sub{color:var(--mute);max-width:560px;margin:0 0 20px}
-.search{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 14px;max-width:520px}
-.search input{width:100%;border:0;background:none;color:var(--ink);font:inherit;outline:none;padding:10px 0}
-.hub{padding:26px 0 4px}.hub h2{margin:0 0 4px;font-size:1.4rem}.hub p{margin:0 0 14px;color:var(--mute)}
+.sub{color:var(--mute);max-width:520px;margin:0 0 18px}
+.search{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 14px;max-width:520px}
+.search input{width:100%;border:0;background:none;color:var(--ink);font:inherit;outline:none;padding:11px 0}
+.pic{aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:linear-gradient(135deg,var(--brand),#0b5c37);display:grid;place-items:center}
+.pic svg{width:90px;height:90px;opacity:.9}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.upd{display:flex;gap:10px;align-items:center;background:var(--brand2);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+.upd b{color:var(--brand);white-space:nowrap}
+.hub{padding:24px 0 4px}.hub h2{margin:0 0 4px;font-size:1.4rem}.hub p{margin:0 0 14px;color:var(--mute)}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
-.card{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
-.card:hover{border-color:var(--brand)}
+.card{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;transition:.15s}
+.card:hover{border-color:var(--brand);transform:translateY(-2px)}
 .ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--brand2);color:var(--brand);display:grid;place-items:center}
 .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .card h3{margin:0 0 2px;font-size:1rem}.card small{color:var(--mute);display:block;line-height:1.4}
 .empty{display:none;color:var(--mute);padding:30px 0;text-align:center}
-.back{display:inline-block;margin:24px 0 8px;color:var(--brand);font-weight:600}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.gal figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:1;background:var(--card)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.about{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:26px}
+.about h2{margin:0 0 8px}.about p{margin:0;color:var(--mute)}
+.cta{margin:30px 0 10px;background:var(--brand);color:#fff;border-radius:20px;padding:24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.cta h2{margin:0 0 4px;font-size:1.25rem}.cta p{margin:0;opacity:.9}
+.cta .btn{background:#fff;color:#0b5c37}
+.back{display:inline-block;margin:22px 0 8px;color:var(--brand);font-weight:600}
 .gh{display:flex;gap:14px;align-items:center;margin:8px 0 6px}
 .gh .ic{width:52px;height:52px}.gh h1{margin:0;font-size:clamp(1.6rem,6vw,2.3rem)}
-.lead{color:var(--mute);font-size:1.05rem}
-.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:18px 0}
+.lead{color:var(--mute);font-size:1.05rem}.meta{font-size:.82rem;color:var(--mute)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:16px 0}
 .box h2{margin:0 0 10px;font-size:1.15rem}
 .box ol,.box ul{margin:0;padding-left:20px}.box li{margin:8px 0}
-.cta{margin:36px 0 10px;background:var(--brand);color:#fff;border-radius:20px;padding:24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
-.cta h2{margin:0 0 4px;font-size:1.25rem}.cta p{margin:0;opacity:.9}
-.cta a{background:#fff;color:#0b5c37;font-weight:700;padding:11px 20px;border-radius:12px}
-footer{margin-top:30px;border-top:1px solid var(--line);padding:22px 0 34px;color:var(--mute);font-size:.84rem}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+footer{margin-top:30px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:.84rem}
 .note{margin-top:12px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+#top-btn{position:fixed;right:16px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;display:none;box-shadow:0 4px 14px #0004}
+@media print{header,footer,.acts,#top-btn{display:none}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#0f7a4a"/><path d="M4 11l8-4 8 4-8 4zM8 13v3c2 1.5 6 1.5 8 0v-3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M20 11v5" stroke="#e3b341" stroke-width="1.6" stroke-linecap="round"/></symbol>
 <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></symbol>
 <symbol id="i-move" viewBox="0 0 24 24"><path d="M3 12h13M12 6l6 6-6 6M21 4v16"/></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
@@ -61,117 +86,115 @@ footer{margin-top:30px;border-top:1px solid var(--line);padding:22px 0 34px;colo
 </svg>
 
 <header><div class="wrap nav">
-  <a class="logo" href="#top">Corper<b>Next</b></a>
-  <nav class="links"><a href="#nysc">NYSC</a><a href="#opps">Opportunities</a><a href="#career">Career</a></nav>
+  <a class="logo" href="#top"><svg><use href="#logo"/></svg><span>Corper<b>Next</b></span></a>
+  <nav class="links"><a href="#nysc">NYSC</a><a href="#opps">Opportunities</a><a href="#career">Career</a><a class="btn" id="wa-top" style="display:none" target="_blank" rel="noopener">Join us</a></nav>
 </div></header>
 
 <main class="wrap" id="top">
-  <div id="home">
-    <div class="hero">
+ <div id="home">
+  <div class="hero">
+    <div>
       <span class="tag">For Nigerian corps members and graduates</span>
       <h1>Get through NYSC. <span>Get ahead after it.</span></h1>
       <p class="sub">Free, step-by-step guides for camp, posting, clearance and the career moves that come next.</p>
       <div class="search"><input id="q" type="search" placeholder="Search guides, e.g. relocation, CV, scholarships" aria-label="Search guides"></div>
     </div>
-    <div id="hubs"></div>
-    <div class="empty" id="empty">No guide matches that search. Try another word.</div>
-    <div class="cta" id="contact">
-      <div><h2>Missing a guide? Spotted an error?</h2><p>Tell us and we will fix it fast.</p></div>
-      <a href="#">Send feedback</a>
-    </div>
+    <div class="pic"><svg><use href="#logo"/></svg><img src="hero.jpg" alt="Corps members in NYSC uniform" style="position:absolute;opacity:0" onload="this.parentNode.innerHTML='';this.style.cssText='';this.parentNode.appendChild(this)" onerror="this.remove()"></div>
   </div>
-  <div id="guide" style="display:none"></div>
+  <div id="upd"></div>
+  <div id="hubs"></div>
+  <div class="empty" id="empty">No guide matches that search. Try another word.</div>
+
+  <section class="hub" id="gal" hidden><h2>Corps members in action</h2><p>Real moments from the service year.</p>
+   <div class="gal">
+    <figure><img src="corper1.jpg" alt="Corps member in NYSC uniform" loading="lazy" onload="gal.hidden=false" onerror="this.parentNode.remove()"></figure>
+    <figure><img src="corper2.jpg" alt="Corps members at CDS" loading="lazy" onload="gal.hidden=false" onerror="this.parentNode.remove()"></figure>
+    <figure><img src="corper3.jpg" alt="Corps members at camp" loading="lazy" onload="gal.hidden=false" onerror="this.parentNode.remove()"></figure>
+   </div></section>
+
+  <div class="about" id="about"><h2>About CorperNext</h2>
+   <p>CorperNext is a free, community-run resource that helps Nigerian corps members navigate service year and plan what comes next. We turn scattered information into simple, step-by-step guides.</p></div>
+
+  <div class="cta" id="contact">
+    <div><h2>Missing a guide? Spotted an error?</h2><p>Tell us and we will fix it fast.</p></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" id="fb" style="display:none" target="_blank" rel="noopener">Send feedback</a><a class="btn" id="wa" style="display:none" target="_blank" rel="noopener">Join our community</a></div>
+  </div>
+ </div>
+ <div id="guide" style="display:none"></div>
 </main>
 
+<button id="top-btn" aria-label="Back to top" onclick="scrollTo(0,0)">↑</button>
+
 <footer><div class="wrap">
-  <div><b>CorperNext</b> · Last updated: November 2026</div>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between"><span><b>CorperNext</b> · Last updated: November 2026</span><span><a href="#nysc">NYSC</a> · <a href="#opps">Opportunities</a> · <a href="#career">Career</a> · <a href="#about">About</a></span></div>
   <div class="note">CorperNext is an independent community resource and is not affiliated with the NYSC. Rules, dates and fees change, so always confirm with official NYSC channels before acting.</div>
 </div></footer>
 
 <script>
+/* ===== EDIT THESE ===== */
+var CFG={whatsapp:"",email:""};   // e.g. whatsapp:"https://chat.whatsapp.com/XXXX", email:"you@gmail.com"
+var UPDATES=[["Nov 2026","CorperNext launched with 12 free guides."]];
+var UPDATED="November 2026";
+/* ====================== */
 var HUBS=[["nysc","NYSC Hub","Everything you need to navigate your service year successfully."],["opps","Opportunities Hub","Openings that help you grow and prepare for life after NYSC."],["career","Career Hub","Tools to turn your service year into a strong career start."]];
-// slug, icon, title, short description, hub, intro, steps, tips
 var G=[
 ["camp-checklist","i-list","Camp Checklist","What to pack, wear and prepare before orientation.",0,
-"Camp is much easier when you arrive prepared. Pack light, but pack smart.",
-["Documents: your call-up letter, original credentials, passport photographs and photocopies of everything.","Clothing: white T-shirts and shorts or trousers for activities, comfortable trainers, a light jacket and sleepwear.","Bedding and bathroom: bedsheets, a pillow, a mosquito net, a bucket, slippers and toiletries.","Health: your personal medication, a small first-aid kit and a water bottle.","Money and gadgets: some cash, a power bank, a phone charger and a padlock for your bag."],
-["Check your call-up letter for the official list of what to bring and what is banned.","Mark your items with your name so they do not get mixed up.","Leave valuables you do not need at home."]],
+"Camp is easier when you arrive prepared. Pack light, but pack smart.",
+["Documents: call-up letter, original credentials, passport photographs and photocopies.","Clothing: white T-shirts and shorts or trousers, comfortable trainers, a light jacket and sleepwear.","Bedding and bathroom: bedsheets, pillow, mosquito net, bucket, slippers and toiletries.","Health: personal medication, a small first-aid kit and a water bottle.","Money and gadgets: some cash, power bank, charger and a padlock."],
+["Check your call-up letter for the official list of what to bring and what is banned.","Mark your items with your name, and leave unneeded valuables at home."]],
 ["relocation-guide","i-move","Relocation Guide","How to request a change of state or location.",0,
-"Relocation (redeployment) means asking to serve in a different state or place. It is granted only for genuine reasons.",
-["Confirm your reason. Common ones include marriage, health, security and family circumstances.","Gather proof, such as a marriage certificate, a medical report from a recognised hospital or supporting letters.","Submit your request through the channel NYSC currently approves, such as the portal or the state office.","Wait for a decision. Do not move before you are approved.","If approved, collect your redeployment letter and report to the new state office."],
-["Apply early, because processing takes time.","Approval is at NYSC’s discretion and rules change, so confirm the current requirements.","Never pay anyone who promises you a relocation."]],
+"Relocation (redeployment) means asking to serve elsewhere. It is granted only for genuine reasons.",
+["Confirm your reason, such as marriage, health, security or family circumstances.","Gather proof, such as a marriage certificate or a medical report from a recognised hospital.","Submit your request through the channel NYSC currently approves.","Wait for a decision, and do not move before you are approved.","If approved, collect your redeployment letter and report to the new state office."],
+["Apply early, and confirm the current requirements, because approval is at NYSC’s discretion.","Never pay anyone who promises you a relocation."]],
 ["ppa-guide","i-pin","PPA Guide","Finding and settling into your place of primary assignment.",0,
 "Your PPA (place of primary assignment) is where you work during your service year.",
-["Collect your posting letter at camp or from the state secretariat.","Report to your PPA within the stated time with your posting letter.","Get your PPA to sign the acceptance letter and submit it as instructed by your Local Government Inspector (LGI).","Learn your duties and keep a simple record of the tasks you handle.","If the PPA is unsuitable, ask about redeployment through the proper channel."],
-["Where possible, choose a PPA that matches your career goals.","Be punctual and dress well, because a good reference letter helps later.","Record your achievements for your CV."]],
+["Collect your posting letter at camp or from the state secretariat.","Report to your PPA within the stated time.","Get your PPA to sign the acceptance letter and submit it as your Local Government Inspector (LGI) directs.","Learn your duties and keep a simple record of your tasks.","If the PPA is unsuitable, ask about redeployment through the proper channel."],
+["Where possible, choose a PPA that matches your career goals.","Be punctual, because a good reference letter helps later."]],
 ["clearance-guide","i-check","Clearance Guide","Monthly clearance and final passing-out steps.",0,
-"Clearance confirms you are meeting your service requirements each month. It is also needed to pass out.",
-["Attend your Community Development Service (CDS) group regularly.","Get your PPA to confirm your attendance each month.","Complete your monthly clearance in the way your state requires, such as portal or biometric clearance.","Keep a record of every month you clear.","At the end, complete the passing-out requirements and collect your certificate."],
-["A missed clearance can delay your passing out.","Keep screenshots or copies as proof.","Confirm dates and procedures with your LGI."]],
+"Clearance confirms you are meeting your service requirements each month, and is needed to pass out.",
+["Attend your Community Development Service (CDS) group regularly.","Get your PPA to confirm your attendance each month.","Complete monthly clearance in the way your state requires.","Keep a record of every month you clear.","At the end, complete the passing-out requirements and collect your certificate."],
+["A missed clearance can delay your passing out.","Keep screenshots or copies, and confirm procedures with your LGI."]],
 ["graduate-opportunities","i-cap","Graduate Opportunities","Graduate trainee programmes and openings worth applying for.",1,
-"Many companies recruit graduate trainees every year. Start preparing during your service year.",
+"Many companies recruit graduate trainees every year. Start preparing during service.",
 ["List the companies and sectors you want to work in.","Follow their official career pages and trusted job boards.","Prepare a strong CV and cover letter (see the Career Hub).","Apply early and tailor each application.","Practise aptitude tests and interview questions."],
-["Never pay money for a job or an interview.","Apply only through official company websites.","Check eligibility rules such as graduation year and age limits."]],
+["Never pay money for a job or an interview.","Check eligibility rules such as graduation year and age limits."]],
 ["scholarships","i-star","Scholarships and Fellowships","Funding for further study.",1,
-"Scholarships can fund a master’s degree or other further study at home or abroad.",
-["Decide the level and field you want to study.","Shortlist programmes such as Chevening, Commonwealth, DAAD, Fulbright and university scholarships, and verify their current eligibility.","Note deadlines early, because many open months ahead.","Prepare transcripts, referee letters and a clear personal statement.","Apply only on the official website."],
-["Start preparing at least six months before the deadline.","Ask referees early and give them your CV.","Do not pay anyone to “guarantee” a scholarship."]],
+"Scholarships can fund a master’s degree or other study at home or abroad.",
+["Decide the level and field you want to study.","Shortlist programmes such as Chevening, Commonwealth, DAAD, Fulbright and university awards, and verify current eligibility.","Note deadlines early, because many open months ahead.","Prepare transcripts, referee letters and a personal statement.","Apply only on the official website."],
+["Start at least six months before the deadline.","Do not pay anyone to “guarantee” a scholarship."]],
 ["grants","i-coin","Grants and Funding","Support for your business or project idea.",1,
 "Grants and seed funding can help you start or grow a business, but they are competitive.",
-["Define your idea and the problem it solves.","Write a simple business plan with costs and goals.","Look for programmes such as the Tony Elumelu Foundation Entrepreneurship Programme, and for government and NGO schemes.","Prepare a short, clear pitch.","Apply on the official site and meet the deadline."],
-["Real grants do not ask you to pay to receive them.","Keep records of your income and expenses.","Start small to show proof of concept."]],
+["Define your idea and the problem it solves.","Write a simple business plan with costs and goals.","Look at programmes such as the Tony Elumelu Foundation Entrepreneurship Programme, and government and NGO schemes.","Prepare a short, clear pitch.","Apply on the official site before the deadline."],
+["Real grants do not ask you to pay to receive them.","Start small to show your idea works."]],
 ["internships","i-brief","Internships","Placements that build experience while you serve.",1,
-"An internship or volunteer role can add real experience to your CV, even alongside your PPA.",
-["Decide the field you want experience in.","Contact companies and organisations directly, and also check their career pages.","Send a short email with your CV and why you want to join.","Agree on days and hours that fit with your PPA.","Ask for a reference letter at the end."],
-["Be professional, because interns often become hires.","Take on tasks you can list as achievements.","Be careful of unpaid roles that ask you to pay a fee."]],
+"An internship or volunteer role can add real experience to your CV alongside your PPA.",
+["Decide the field you want experience in.","Contact organisations directly and check their career pages.","Email your CV with a short note on why you want to join.","Agree days and hours that fit your PPA.","Ask for a reference letter at the end."],
+["Be professional, because interns often become hires.","Beware of roles that ask you to pay a fee."]],
 ["cv-and-cover-letters","i-file","CV and Cover Letters","Templates and tips that get past screening.",2,
 "A clear CV gets you the interview. Keep it short and focused.",
-["Keep it to one page if you are early in your career, and two at most.","Use these sections: contact details, short summary, education, experience, skills and referees.","Start bullet points with action words and add results where you can.","Tailor it to each job using words from the job advert.","Save it as a PDF and name it Firstname-Lastname-CV."],
-["Check spelling and grammar twice.","Use a professional email address.","Keep your cover letter to four short paragraphs."]],
+["Keep it to one page early in your career, two at most.","Use: contact details, summary, education, experience, skills and referees.","Start bullets with action words and add results where you can.","Tailor it to each job using words from the advert.","Save as a PDF named Firstname-Lastname-CV."],
+["Check spelling twice, and use a professional email address.","Keep your cover letter to four short paragraphs."]],
 ["interview-prep","i-chat","Interview Prep","Common questions and how to answer them.",2,
-"Preparation is what separates confident candidates from nervous ones.",
-["Research the company, its products and its recent news.","Prepare answers to “Tell me about yourself”, your strengths and weaknesses, and “Why us?”","Use the STAR method (Situation, Task, Action, Result) for experience questions.","Prepare two or three questions to ask them.","Dress well, arrive early and send a thank-you message afterwards."],
-["Practise out loud with a friend.","Be honest, and give examples.","Test your internet and device in advance for online interviews."]],
+"Preparation separates confident candidates from nervous ones.",
+["Research the company, its products and recent news.","Prepare answers for “Tell me about yourself”, your strengths and weaknesses, and “Why us?”","Use the STAR method (Situation, Task, Action, Result) for experience questions.","Prepare two or three questions to ask them.","Dress well, arrive early and send a thank-you message."],
+["Practise out loud with a friend.","Test your internet and device in advance for online interviews."]],
 ["skills-and-courses","i-book","Skills and Courses","Free and low-cost courses worth your time.",2,
 "Your service year is a good time to build a skill employers want.",
-["Pick one skill linked to your goal, such as data analysis, digital marketing, writing, design or coding.","Use free or low-cost platforms such as Google Digital Garage, Alison, Coursera (audit options) and YouTube.","Practise with small projects instead of only watching lessons.","Show your work on LinkedIn or in a simple portfolio.","Study a little every day, even 30 minutes."],
-["Finish one course before starting another.","Certificates help, but projects help more.","Join a community so you stay motivated."]],
+["Pick one skill linked to your goal, such as data analysis, digital marketing, writing, design or coding.","Use platforms such as Google Digital Garage, Alison, Coursera (audit options) and YouTube.","Practise with small projects, not only lessons.","Show your work on LinkedIn or a simple portfolio.","Study a little every day, even 30 minutes."],
+["Finish one course before starting another.","Certificates help, but projects help more."]],
 ["side-income-ideas","i-bulb","Side Income Ideas","Practical ways to earn alongside your PPA.",2,
-"A small side income can ease the pressure of the allowance, but your PPA duties come first.",
-["List your skills and what people around you need.","Ideas: tutoring, freelance writing or design, social media management, tailoring, catering and selling products online.","Start small and test before you spend much money.","Fit it around your PPA and CDS schedule.","Track your income and reinvest part of it."],
-["Avoid get-rich-quick and “double your money” schemes.","Do not neglect your service requirements.","Start with the skills you already have."]]];
+"A small side income can ease pressure, but your PPA duties come first.",
+["List your skills and what people around you need.","Ideas: tutoring, freelance writing or design, social media management, tailoring, catering and online selling.","Start small and test before spending much.","Fit it around your PPA and CDS schedule.","Track your income and reinvest part of it."],
+["Avoid get-rich-quick and “double your money” schemes.","Never neglect your service requirements."]]];
 
-var root=document.getElementById("hubs"),home=document.getElementById("home"),gd=document.getElementById("guide");
+var root=document.getElementById("hubs"),home=document.getElementById("home"),gd=document.getElementById("guide"),gal=document.getElementById("gal");
 function icon(i){return '<div class="ic"><svg><use href="#'+i+'"/></svg></div>'}
+function li(a){return a.map(function(s){return "<li>"+s+"</li>"}).join("")}
 function render(f){
  f=(f||"").toLowerCase().trim();var html="",n=0;
  HUBS.forEach(function(h,hi){
   var c="";G.forEach(function(g){
-   if(g[4]!=hi)return;if(f&&(g[2]+" "+g[3]).toLowerCase().indexOf(f)<0)return;n++;
+   if(g[4]!=hi||(f&&(g[2]+" "+g[3]).toLowerCase().indexOf(f)<0))return;n++;
    c+='<a class="card" href="#'+g[0]+'">'+icon(g[1])+'<div><h3>'+g[2]+'</h3><small>'+g[3]+'</small></div></a>';
   });
-  if(c)html+='<section class="hub" id="'+h[0]+'"><h2>'+h[1]+'</h2><p>'+h[2]+'</p><div class="grid">'+c+'</div></section>';
- });
- root.innerHTML=html;document.getElementById("empty").style.display=n?"none":"block";
-}
-function li(a){return a.map(function(s){return "<li>"+s+"</li>"}).join("")}
-function route(){
- var h=location.hash.slice(1),g=null;
- G.forEach(function(x){if(x[0]===h)g=x});
- if(g){
-  var hub=HUBS[g[4]];
-  home.style.display="none";gd.style.display="block";
-  gd.innerHTML='<a class="back" href="#'+hub[0]+'">← Back to '+hub[1]+'</a><div class="gh">'+icon(g[1])+'<h1>'+g[2]+'</h1></div><p class="lead">'+g[5]+'</p><div class="box"><h2>Step by step</h2><ol>'+li(g[6])+'</ol></div><div class="box"><h2>Good to know</h2><ul>'+li(g[7])+'</ul></div><a class="back" href="#'+hub[0]+'">← All '+hub[1]+' guides</a>';
-  window.scrollTo(0,0);
- }else{
-  gd.style.display="none";home.style.display="block";
-  var el=h&&document.getElementById(h);
-  if(el)el.scrollIntoView();else window.scrollTo(0,0);
- }
-}
-document.getElementById("q").addEventListener("input",function(e){render(e.target.value)});
-window.addEventListener("hashchange",route);
-render();route();
-</script>
-</body>
-</html>
+  if(c)html+='<section class="hub" id="'+h[0]+'"><h2>'+h[1]+'</h2><p>'+h[2]+'</p><div class="grid">'+c+'</div></se
